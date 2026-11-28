@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <meta name="theme-color" content="#100D10">
+    <meta name="theme-color" content="#08101F">
     <title>@yield('title', 'Dashboard') · Perpustakaan Azam</title>
     <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
@@ -18,10 +18,10 @@
         $navNotifications = $authUser->notifications()->latest()->limit(5)->get();
     @endphp
 
-    <aside class="sidebar fixed inset-y-0 left-0 z-50 flex w-72 -translate-x-full flex-col border-r border-white/10 bg-[#151114]/95 backdrop-blur-2xl transition-transform duration-300 lg:translate-x-0">
+    <aside class="sidebar fixed inset-y-0 left-0 z-50 flex w-72 -translate-x-full flex-col border-r border-accent/15 bg-[#0d1830]/95 backdrop-blur-2xl transition-transform duration-300 lg:translate-x-0">
         <div class="flex items-center gap-3 px-5 pb-5 pt-6">
-            <div class="flex h-11 w-11 items-center justify-center rounded-xl border border-gold/30 bg-gradient-to-br from-primary via-secondary to-[#3b0f19] shadow-glow">
-                <span class="font-display text-lg font-bold text-[#e9cf9c]">A</span>
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl border border-accent/40 bg-gradient-to-br from-primary via-secondary to-accent shadow-glow">
+                <span class="font-display text-lg font-bold text-white">A</span>
             </div>
             <div class="leading-tight">
                 <p class="text-[10px] font-semibold uppercase tracking-[0.28em] text-rose/80">Perpustakaan</p>

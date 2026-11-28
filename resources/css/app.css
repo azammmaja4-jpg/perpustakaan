@@ -8,22 +8,22 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
     --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
 
-    --color-ink: #100d10;
-    --color-surface: #1c171a;
-    --color-surface-light: #282025;
-    --color-primary: #581525;
-    --color-secondary: #741b32;
-    --color-accent: #a93d57;
-    --color-rose: #d69aa8;
-    --color-cream: #f7f1f3;
-    --color-muted: #b7a9ae;
-    --color-success: #4caf85;
-    --color-warning: #e5b45b;
-    --color-danger: #d95768;
-    --color-gold: #c9a35a;
+    --color-ink: #08101f;
+    --color-surface: #101a30;
+    --color-surface-light: #182743;
+    --color-primary: #1d4ed8;
+    --color-secondary: #3b82f6;
+    --color-accent: #38bdf8;
+    --color-rose: #7dd3fc;
+    --color-cream: #f8fafc;
+    --color-muted: #9fb0c9;
+    --color-success: #22c55e;
+    --color-warning: #f59e0b;
+    --color-danger: #ef4444;
+    --color-gold: #f0c45c;
 
-    --shadow-soft: 0 18px 50px -24px rgb(0 0 0 / 0.7);
-    --shadow-glow: 0 0 0 1px rgb(169 61 87 / 0.18), 0 18px 40px -20px rgb(169 61 87 / 0.55);
+    --shadow-soft: 0 18px 50px -24px rgb(0 0 0 / 0.75);
+    --shadow-glow: 0 0 0 1px rgb(56 189 248 / 0.28), 0 18px 45px -18px rgb(59 130 246 / 0.65);
 }
 
 @layer base {
@@ -35,8 +35,9 @@
     body {
         @apply bg-ink text-cream font-sans antialiased;
         background-image:
-            radial-gradient(900px 500px at 85% -10%, rgb(116 27 50 / 0.28), transparent 60%),
-            radial-gradient(700px 420px at -10% 20%, rgb(88 21 37 / 0.24), transparent 65%);
+            radial-gradient(900px 500px at 85% -10%, rgb(56 189 248 / 0.22), transparent 60%),
+            radial-gradient(700px 420px at -10% 20%, rgb(59 130 246 / 0.24), transparent 65%),
+            radial-gradient(500px 300px at 50% 110%, rgb(29 78 216 / 0.18), transparent 70%);
         background-attachment: fixed;
     }
 
@@ -46,7 +47,7 @@
 
     * {
         scrollbar-width: thin;
-        scrollbar-color: rgb(169 61 87 / 0.5) transparent;
+        scrollbar-color: rgb(56 189 248 / 0.55) transparent;
     }
 
     ::-webkit-scrollbar {
@@ -86,7 +87,7 @@
     }
 
     .btn-primary {
-        @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-50 border border-accent/30 bg-gradient-to-r from-primary to-secondary text-cream shadow-[0_10px_28px_-14px_rgba(169,61,87,0.9)] hover:from-secondary hover:to-accent hover:shadow-[0_14px_34px_-14px_rgba(169,61,87,1)];
+        @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-50 border border-accent/40 bg-gradient-to-r from-primary via-secondary to-accent text-white shadow-[0_12px_30px_-12px_rgba(56,189,248,0.75)] hover:brightness-110 hover:shadow-[0_16px_38px_-12px_rgba(56,189,248,0.95)];
     }
 
     .btn-gold {
@@ -130,7 +131,7 @@
     }
 
     .checkbox {
-        @apply h-4 w-4 rounded border-white/20 bg-ink text-accent accent-[#a93d57] focus:ring-accent/30;
+        @apply h-4 w-4 rounded border-white/20 bg-ink text-accent accent-[#38bdf8] focus:ring-accent/30;
     }
 
     .badge {
@@ -206,7 +207,7 @@
     }
 
     .nav-link-active {
-        @apply bg-gradient-to-r from-primary/80 to-secondary/50 text-cream shadow-[inset_0_0_0_1px_rgba(169,61,87,0.28)];
+        @apply bg-gradient-to-r from-primary/80 via-secondary/60 to-accent/35 text-cream shadow-[inset_0_0_0_1px_rgba(56,189,248,0.35),0_0_24px_-12px_rgba(56,189,248,0.8)];
     }
 
     .nav-link-active::before {
@@ -239,7 +240,7 @@
     }
 
     .toast-info {
-        @apply border-rose/30 bg-[#26171d]/95 text-[#f4d6de];
+        @apply border-accent/30 bg-[#12233d]/95 text-[#bae6fd];
     }
 
     .modal-backdrop {
@@ -299,7 +300,7 @@
     }
 
     .glow-ring {
-        box-shadow: 0 0 0 1px rgb(169 61 87 / 0.25), 0 0 32px -6px rgb(169 61 87 / 0.5);
+        box-shadow: 0 0 0 1px rgb(56 189 248 / 0.3), 0 0 36px -6px rgb(56 189 248 / 0.55);
     }
 
     .no-scrollbar::-webkit-scrollbar {
